@@ -1156,6 +1156,16 @@ Despite Adaptive Jamming</a><br>
   bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
 </li>
 
+<li>
+  <p><a href="./infocom27pearl.pdf">Pearl: Scalable Perfectly 2-Resilient Routing with Header Rewriting</a><br>
+  Erika R. B&eacute;rczi-Kov&aacute;cs, Gergely Becs&oacute;, J&aacute;nos Tapolcai, Bal&aacute;zs Vass, and Stefan Schmid.<br>
+  IEEE International Conference on Computer Communications (<b>INFOCOM</b>),
+  Honolulu, Hawaii, USA, May 2027.<br>
+  Documents: paper&nbsp;<a href="./infocom27pearl.pdf">pdf</a>,
+  slides&nbsp;<a href="./infocom27pearl-slides.pdf">pdf</a>,
+  bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
+</li>
+
 
                <li>
       <p><a href="./nsdi27.pdf">Vermilion: A Traffic-Aware Reconfigurable Optical Interconnect
