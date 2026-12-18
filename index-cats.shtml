@@ -57,6 +57,15 @@
   Documents: paper&nbsp;<a href="./comnet26rmpls.pdf">pdf</a>,
   bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
 </li>
+
+<li>
+  <p><a href="./comstd26genai.pdf">Toward GenAI-Powered Manufacturing Networks: Challenges and Opportunities</a><br>
+  Peng Qian, Arash Pourdamghani, Andreas Blenk, Stefan Schmid, Vivek Kulkarni, and Noa Zilberman.<br>
+  IEEE Communications Standards Magazine (<b>COMSTD</b>), 2026.<br>
+  Documents: paper&nbsp;<a href="./comstd26genai.pdf">pdf</a>,
+  bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
+</li>
+
                       <li>
       <p><a href="./comnet26.pdf">
       D3: Enhancing Reconfigurable Datacenters with Adaptive Demand-Oblivious and Demand-Aware Integration  
@@ -1176,6 +1185,16 @@ Despite Adaptive Jamming</a><br>
       slides&nbsp;<a href="./nsdi27slides.pdf">pdf</a>, 
       bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
     </li>
+
+    <li>
+  <p><a href="./iclr27rebind.pdf">Rebind: Learning Safer Agent Skills from Evolving Experience</a><br>
+  Yuhan Ma, Yong Li, and Stefan Schmid.<br>
+  15th International Conference on Learning Representations (<b>ICLR</b>),
+  California, USA, April 2027.<br>
+  Documents: paper&nbsp;<a href="./iclr27rebind.pdf">pdf</a>,
+  slides&nbsp;<a href="./iclr27rebind-slides.pdf">pdf</a>,
+  bibtex&nbsp;<a href="./stefan_schmid-all.bib">bib</a></p>
+</li>
 
 <li>
   <p><a href="./aaai27privacy.pdf">On the Hardness of Breaking Privacy in Stable Matching</a><br>
